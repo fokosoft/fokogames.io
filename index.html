@@ -67,6 +67,13 @@
     .section-line{margin:16px auto 0;width:60px;height:3px;background:linear-gradient(to right,#FF2D2D,#F5A623)}
     .section-subtitle{font-family:'Space Mono',monospace;font-size:11px;color:#8A8A8A;margin-top:12px;letter-spacing:1px}
     .games-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px}
+    /* Subapartados dentro de Foko Games: herramientas y juegos. Alineados a la
+       izquierda con una regla, para no competir con el encabezado centrado. */
+    .subsection{display:flex;align-items:center;gap:14px;margin-bottom:28px;flex-wrap:wrap}
+    .subsection h3{font-family:'Press Start 2P',monospace;font-size:11px;letter-spacing:2px;color:var(--sub,#F5A623);line-height:1.7}
+    .sub-note{font-family:'Space Mono',monospace;font-size:10px;color:#4A4A4A;letter-spacing:1px;text-transform:uppercase}
+    .sub-rule{flex:1 1 40px;min-width:30px;height:1px;background:#1A1A1A}
+    .tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;max-width:880px;margin:0 auto 64px}
     .game-card{background:#0A0A0F;border:1px solid #1A1A1A;border-radius:4px;overflow:hidden;transition:border-color .3s,box-shadow .3s,transform .3s;opacity:0;transform:translateY(40px)}
     .game-card.visible{opacity:1;transform:translateY(0);transition:opacity .6s ease,transform .6s ease,border-color .3s,box-shadow .3s}
     .game-card:hover{border-color:var(--accent);box-shadow:0 0 20px var(--accent-glow);transform:translateY(-4px)}
@@ -146,7 +153,7 @@
     .scroll-top{position:fixed;bottom:20px;right:20px;z-index:50;font-family:'Press Start 2P',monospace;font-size:10px;padding:10px 14px;border:1px solid #333;background:#0A0A0F;color:#F0F0F0;border-radius:2px;transition:opacity .3s,border-color .3s;opacity:0;pointer-events:none}
     .scroll-top.visible{opacity:1;pointer-events:auto}
     .scroll-top:hover{border-color:#FF2D2D;color:#FF2D2D}
-    @media(max-width:640px){.games-grid{grid-template-columns:1fr}.section{padding:60px 4vw}.stats-grid{gap:16px}.site-nav{gap:14px}}
+    @media(max-width:640px){.games-grid,.tools-grid{grid-template-columns:1fr}.section{padding:60px 4vw}.stats-grid{gap:16px}.site-nav{gap:14px}}
   </style>
 </head>
 <body>
@@ -210,6 +217,71 @@
         <div class="section-line"></div>
         <p class="section-subtitle">NES &middot; MASTER SYSTEM &middot; GAME BOY &middot; ZX SPECTRUM Y NEXT &middot; COMMODORE 64 &middot; ATARI 2600 &middot; DOS &middot; NAVEGADOR</p>
       </div>
+      <div class="subsection" style="--sub:#00FF88">
+        <h3>HERRAMIENTAS</h3>
+        <span class="sub-note">Cre&aacute; tus propios juegos y export&aacute;los a la m&aacute;quina real</span>
+        <span class="sub-rule"></span>
+      </div>
+      <div class="tools-grid">
+        <article class="game-card featured" style="--accent:#F2860F;--accent-glow:rgba(242,134,15,0.35)" data-delay="0">
+          <div class="game-image"><img src="fokocore-cover.jpg" alt="Foko Core" loading="lazy" decoding="async"></div>
+          <div class="game-body">
+            <div class="game-title-row">
+              <h3 class="game-title">FOKO CORE</h3>
+              <span class="game-badge" style="background:#F2860F;color:#000">BETA</span>
+            </div>
+            <p class="game-genre" style="color:#F2860F">CONSOLA FANTAS&Iacute;A &middot; BASIC Y ENSAMBLADOR</p>
+            <p class="game-desc">Una consola fantas&iacute;a de 8 bits que arranca en su propio BASIC, como un ordenador dom&eacute;stico de los ochenta. Escrib&iacute;s el juego en BASIC o en ensamblador y ves cada l&iacute;nea convertirse en las instrucciones que la m&aacute;quina ejecuta de verdad: se puede pausar, ir paso a paso y mirar la memoria. Lleva <strong>Neutro</strong> dando rivales que mejoran seg&uacute;n c&oacute;mo juegues, y exporta a una ESP32-S3 real.</p>
+            <p class="game-platforms">NAVEGADOR Y WINDOWS &middot; DEMO GRATIS &middot; COMPLETA 9,09 &euro;</p>
+            <a href="https://foko-games.itch.io/foko-core" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#F2860F;color:#000">PROBAR</a>
+          </div>
+        </article>
+        <article class="game-card featured" style="--accent:#E8484A;--accent-glow:rgba(232,72,74,0.35)" data-delay="1">
+          <div class="game-image"><img src="zxnex-cover.jpg" alt="ZxNextMaker" loading="lazy" decoding="async"></div>
+          <div class="game-body">
+            <div class="game-title-row">
+              <h3 class="game-title">ZXNEXTMAKER</h3>
+              <span class="game-badge" style="background:#E8484A;color:#fff">9,99 &euro;</span>
+            </div>
+            <p class="game-genre" style="color:#E8484A">MOTOR &middot; EDITOR ZX SPECTRUM NEXT</p>
+            <p class="game-desc">Cre&aacute; juegos de ZX Spectrum y ZX Spectrum Next sin escribir c&oacute;digo: dibuj&aacute;s, mont&aacute;s salas y das conducta con bloques, y la app genera el c&oacute;digo m&aacute;quina. Cuatro tipos de juego &mdash;plataformas, cenital, isom&eacute;trico y conversacional&mdash; con Layer 2 de 256 colores, sprites por hardware y m&uacute;sica a nueve voces en el Next.</p>
+            <p class="game-platforms">WINDOWS &middot; EXPORTA .TAP Y .NEX</p>
+            <a href="https://foko-games.itch.io/zxnex" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#E8484A;color:#fff">COMPRAR</a>
+          </div>
+        </article>
+        <article class="game-card featured" style="--accent:#00FF88;--accent-glow:rgba(0,255,136,0.35)" data-delay="2">
+          <div class="game-image"><img src="nesgamestudio.png" alt="NES Game Studio" loading="lazy" decoding="async"></div>
+          <div class="game-body">
+            <div class="game-title-row">
+              <h3 class="game-title">NES GAME STUDIO</h3>
+              <span class="game-badge" style="background:#00FF88">NUEVO</span>
+            </div>
+            <p class="game-genre" style="color:#00FF88">MOTOR &middot; EDITOR NES</p>
+            <p class="game-desc">Cre&aacute; un juego completo de NES real desde el navegador, sin programar: arte, mundo, reglas, m&uacute;sica y exportaci&oacute;n directa a un archivo .nes jugable.</p>
+            <p class="game-platforms">BROWSER &middot; EXPORTA .NES</p>
+            <a href="https://foko-games.itch.io/nes-game-studio" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#00FF88;color:#000">PROBAR AHORA</a>
+            <p class="press-badge">📰 Cobertura en prensa retro &middot; <a href="https://foko-games.itch.io/nes-game-studio/devlog" target="_blank" rel="noopener noreferrer">Ver devlog</a></p>
+          </div>
+        </article>
+        <article class="game-card featured" style="--accent:#F5A623;--accent-glow:rgba(245,166,35,0.35)" data-delay="3">
+          <div class="game-image"><img src="zxsmaker-cover.png" alt="ZXS-Maker" loading="lazy" decoding="async"></div>
+          <div class="game-body">
+            <div class="game-title-row">
+              <h3 class="game-title">ZXS-MAKER</h3>
+              <span class="game-badge" style="background:#F5A623">NUEVO</span>
+            </div>
+            <p class="game-genre" style="color:#F5A623">MOTOR &middot; EDITOR ZX SPECTRUM</p>
+            <p class="game-desc">Cre&aacute; un juego real de ZX Spectrum desde el navegador: cuatro motores (cenital, texto, isom&eacute;trico, plataformas) y exportaci&oacute;n directa a .TAP, sin ensamblador externo.</p>
+            <p class="game-platforms">BROWSER &middot; EXPORTA .TAP</p>
+            <a href="https://foko-games.itch.io/zxs-maker" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#F5A623;color:#000">PROBAR AHORA</a>
+          </div>
+        </article>
+      </div>
+      <div class="subsection">
+        <h3>JUEGOS</h3>
+        <span class="sub-note">24 t&iacute;tulos publicados</span>
+        <span class="sub-rule"></span>
+      </div>
       <div class="games-grid">
         <article class="game-card featured" style="--accent:#E0B13C;--accent-glow:rgba(224,177,60,0.35)" data-delay="0">
           <div class="game-image"><img src="colossus-cover.jpg" alt="Colossus Crash" loading="lazy" decoding="async"></div>
@@ -250,33 +322,7 @@
             <a href="https://foko-games.itch.io/nes-experiencie" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#2BE0D6;color:#000">DESCARGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#F2860F;--accent-glow:rgba(242,134,15,0.35)" data-delay="3">
-          <div class="game-image"><img src="fokocore-cover.jpg" alt="Foko Core" loading="lazy" decoding="async"></div>
-          <div class="game-body">
-            <div class="game-title-row">
-              <h3 class="game-title">FOKO CORE</h3>
-              <span class="game-badge" style="background:#F2860F;color:#000">BETA</span>
-            </div>
-            <p class="game-genre" style="color:#F2860F">CONSOLA FANTAS&Iacute;A &middot; BASIC Y ENSAMBLADOR</p>
-            <p class="game-desc">Una consola fantas&iacute;a de 8 bits que arranca en su propio BASIC, como un ordenador dom&eacute;stico de los ochenta. Escrib&iacute;s el juego en BASIC o en ensamblador y ves cada l&iacute;nea convertirse en las instrucciones que la m&aacute;quina ejecuta de verdad: se puede pausar, ir paso a paso y mirar la memoria. Lleva <strong>Neutro</strong> dando rivales que mejoran seg&uacute;n c&oacute;mo juegues, y exporta a una ESP32-S3 real.</p>
-            <p class="game-platforms">NAVEGADOR Y WINDOWS &middot; DEMO GRATIS &middot; COMPLETA 9,09 &euro;</p>
-            <a href="https://foko-games.itch.io/foko-core" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#F2860F;color:#000">PROBAR</a>
-          </div>
-        </article>
-        <article class="game-card featured" style="--accent:#E8484A;--accent-glow:rgba(232,72,74,0.35)" data-delay="1">
-          <div class="game-image"><img src="zxnex-cover.jpg" alt="ZxNextMaker" loading="lazy" decoding="async"></div>
-          <div class="game-body">
-            <div class="game-title-row">
-              <h3 class="game-title">ZXNEXTMAKER</h3>
-              <span class="game-badge" style="background:#E8484A;color:#fff">9,99 &euro;</span>
-            </div>
-            <p class="game-genre" style="color:#E8484A">MOTOR &middot; EDITOR ZX SPECTRUM NEXT</p>
-            <p class="game-desc">Cre&aacute; juegos de ZX Spectrum y ZX Spectrum Next sin escribir c&oacute;digo: dibuj&aacute;s, mont&aacute;s salas y das conducta con bloques, y la app genera el c&oacute;digo m&aacute;quina. Cuatro tipos de juego &mdash;plataformas, cenital, isom&eacute;trico y conversacional&mdash; con Layer 2 de 256 colores, sprites por hardware y m&uacute;sica a nueve voces en el Next.</p>
-            <p class="game-platforms">WINDOWS &middot; EXPORTA .TAP Y .NEX</p>
-            <a href="https://foko-games.itch.io/zxnex" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#E8484A;color:#fff">COMPRAR</a>
-          </div>
-        </article>
-        <article class="game-card featured" style="--accent:#22D3EE;--accent-glow:rgba(34,211,238,0.35)" data-delay="1">
+        <article class="game-card featured" style="--accent:#22D3EE;--accent-glow:rgba(34,211,238,0.35)" data-delay="3">
           <div class="game-image"><img src="fokorbit-cover.jpg" alt="FOKORBIT" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -289,7 +335,7 @@
             <a href="https://foko-games.itch.io/fokorbit" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#22D3EE;color:#000">JUGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#C8873C;--accent-glow:rgba(200,135,60,0.35)" data-delay="2">
+        <article class="game-card featured" style="--accent:#C8873C;--accent-glow:rgba(200,135,60,0.35)" data-delay="4">
           <div class="game-image"><img class="top" src="thomasblack-cover.jpg" alt="Thomas Black" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -302,7 +348,7 @@
             <a href="https://foko-games.itch.io/thomas-black" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#C8873C;color:#000">JUGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#4FB8F5;--accent-glow:rgba(79,184,245,0.35)" data-delay="3">
+        <article class="game-card featured" style="--accent:#4FB8F5;--accent-glow:rgba(79,184,245,0.35)" data-delay="5">
           <div class="game-image"><img src="scarf-cover.png" alt="SCARF" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -315,7 +361,7 @@
             <a href="https://foko-games.itch.io/scarf" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#4FB8F5;color:#000">DESCARGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#FF3E9D;--accent-glow:rgba(255,62,157,0.35)" data-delay="4">
+        <article class="game-card featured" style="--accent:#FF3E9D;--accent-glow:rgba(255,62,157,0.35)" data-delay="6">
           <div class="game-image"><img class="top" src="neutrodance-cover.jpg" alt="Neutro Dance" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -328,7 +374,7 @@
             <a href="https://foko-games.itch.io/neutro-dance" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#FF3E9D;color:#fff">JUGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#9BBC0F;--accent-glow:rgba(155,188,15,0.35)" data-delay="1">
+        <article class="game-card featured" style="--accent:#9BBC0F;--accent-glow:rgba(155,188,15,0.35)" data-delay="7">
           <div class="game-image"><img class="top" src="poko-cover.jpg" alt="Poko" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -341,7 +387,7 @@
             <a href="https://foko-games.itch.io/poko" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#9BBC0F;color:#000">DESCARGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#FFC233;--accent-glow:rgba(255,194,51,0.35)" data-delay="2">
+        <article class="game-card featured" style="--accent:#FFC233;--accent-glow:rgba(255,194,51,0.35)" data-delay="8">
           <div class="game-image"><img src="mirror-cover.jpg" alt="Mirror Arena" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -354,7 +400,7 @@
             <a href="https://foko-games.itch.io/mirror-arena" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#FFC233;color:#000">DESCARGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#D946EF;--accent-glow:rgba(217,70,239,0.35)" data-delay="1">
+        <article class="game-card featured" style="--accent:#D946EF;--accent-glow:rgba(217,70,239,0.35)" data-delay="9">
           <div class="game-image"><img class="top" src="nemesis-cover.png" alt="Nemesis Adaptive" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -367,7 +413,7 @@
             <a href="https://foko-games.itch.io/nmesis-adaptative" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#D946EF;color:#fff">DESCARGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#C4213A;--accent-glow:rgba(196,33,58,0.35)" data-delay="2">
+        <article class="game-card featured" style="--accent:#C4213A;--accent-glow:rgba(196,33,58,0.35)" data-delay="10">
           <div class="game-image"><img class="top" src="raid-cover.jpg" alt="Raid Attack" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -380,7 +426,7 @@
             <a href="https://foko-games.itch.io/raid-attack" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#C4213A;color:#fff">DESCARGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#C9B99B;--accent-glow:rgba(201,185,155,0.3)" data-delay="1">
+        <article class="game-card featured" style="--accent:#C9B99B;--accent-glow:rgba(201,185,155,0.3)" data-delay="11">
           <div class="game-image"><img src="her-cover.jpg" alt="HER" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -393,7 +439,7 @@
             <a href="https://foko-games.itch.io/her" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#C9B99B;color:#000">JUGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#3B82F6;--accent-glow:rgba(59,130,246,0.35)" data-delay="1">
+        <article class="game-card featured" style="--accent:#3B82F6;--accent-glow:rgba(59,130,246,0.35)" data-delay="12">
           <div class="game-image"><img class="top" src="ascii-cover.jpg" alt="ASCII Empires" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -406,7 +452,7 @@
             <a href="https://foko-games.itch.io/ascii-empires" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#3B82F6;color:#fff">JUGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#E85D2A;--accent-glow:rgba(232,93,42,0.35)" data-delay="2">
+        <article class="game-card featured" style="--accent:#E85D2A;--accent-glow:rgba(232,93,42,0.35)" data-delay="13">
           <div class="game-image"><img src="rocketsky-cover.jpg" alt="Rocket and Sky" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -419,7 +465,7 @@
             <a href="https://foko-games.itch.io/rocket-sky" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#E85D2A;color:#fff">DESCARGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#FF7A00;--accent-glow:rgba(255,122,0,0.35)" data-delay="1">
+        <article class="game-card featured" style="--accent:#FF7A00;--accent-glow:rgba(255,122,0,0.35)" data-delay="14">
           <div class="game-image"><img class="top" src="fokoom-cover.jpg" alt="FOKOOM" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -432,34 +478,7 @@
             <a href="https://foko-games.itch.io/fokoom" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#FF7A00;color:#000">DESCARGAR</a>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#00FF88;--accent-glow:rgba(0,255,136,0.35)" data-delay="1">
-          <div class="game-image"><img src="nesgamestudio.png" alt="NES Game Studio" loading="lazy" decoding="async"></div>
-          <div class="game-body">
-            <div class="game-title-row">
-              <h3 class="game-title">NES GAME STUDIO</h3>
-              <span class="game-badge" style="background:#00FF88">NUEVO</span>
-            </div>
-            <p class="game-genre" style="color:#00FF88">MOTOR &middot; EDITOR NES</p>
-            <p class="game-desc">Cre&aacute; un juego completo de NES real desde el navegador, sin programar: arte, mundo, reglas, m&uacute;sica y exportaci&oacute;n directa a un archivo .nes jugable.</p>
-            <p class="game-platforms">BROWSER &middot; EXPORTA .NES</p>
-            <a href="https://foko-games.itch.io/nes-game-studio" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#00FF88;color:#000">PROBAR AHORA</a>
-            <p class="press-badge">📰 Cobertura en prensa retro &middot; <a href="https://foko-games.itch.io/nes-game-studio/devlog" target="_blank" rel="noopener noreferrer">Ver devlog</a></p>
-          </div>
-        </article>
-        <article class="game-card featured" style="--accent:#F5A623;--accent-glow:rgba(245,166,35,0.35)" data-delay="1">
-          <div class="game-image"><img src="zxsmaker-cover.png" alt="ZXS-Maker" loading="lazy" decoding="async"></div>
-          <div class="game-body">
-            <div class="game-title-row">
-              <h3 class="game-title">ZXS-MAKER</h3>
-              <span class="game-badge" style="background:#F5A623">NUEVO</span>
-            </div>
-            <p class="game-genre" style="color:#F5A623">MOTOR &middot; EDITOR ZX SPECTRUM</p>
-            <p class="game-desc">Cre&aacute; un juego real de ZX Spectrum desde el navegador: cuatro motores (cenital, texto, isom&eacute;trico, plataformas) y exportaci&oacute;n directa a .TAP, sin ensamblador externo.</p>
-            <p class="game-platforms">BROWSER &middot; EXPORTA .TAP</p>
-            <a href="https://foko-games.itch.io/zxs-maker" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#F5A623;color:#000">PROBAR AHORA</a>
-          </div>
-        </article>
-        <article class="game-card" style="--accent:#FACC15;--accent-glow:rgba(250,204,21,0.3)" data-delay="3">
+        <article class="game-card" style="--accent:#FACC15;--accent-glow:rgba(250,204,21,0.3)" data-delay="15">
           <div class="game-image"><img class="top" src="duck-cover.png" alt="DUCK" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row"><h3 class="game-title">DUCK</h3><span class="game-badge" style="background:#FACC15">NUEVO</span></div>
@@ -469,7 +488,7 @@
             <a href="https://foko-games.itch.io/duck" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#FACC15;color:#000">JUGAR</a>
           </div>
         </article>
-        <article class="game-card" style="--accent:#14B8A6;--accent-glow:rgba(20,184,166,0.3)" data-delay="4">
+        <article class="game-card" style="--accent:#14B8A6;--accent-glow:rgba(20,184,166,0.3)" data-delay="16">
           <div class="game-image"><img src="microban-cover.png" alt="Microban" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row"><h3 class="game-title">MICROBAN</h3><span class="game-badge" style="background:#14B8A6">NUEVO</span></div>
@@ -479,7 +498,7 @@
             <a href="https://foko-games.itch.io/microban" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#14B8A6;color:#000">JUGAR</a>
           </div>
         </article>
-        <article class="game-card" style="--accent:#818CF8;--accent-glow:rgba(129,140,248,0.3)" data-delay="5">
+        <article class="game-card" style="--accent:#818CF8;--accent-glow:rgba(129,140,248,0.3)" data-delay="17">
           <div class="game-image"><img src="sokosoko-cover.png" alt="SokoSoko" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row"><h3 class="game-title">SOKOSOKO</h3><span class="game-badge" style="background:#818CF8">NUEVO</span></div>
@@ -489,7 +508,7 @@
             <a href="https://foko-games.itch.io/sokosoko" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#818CF8;color:#000">JUGAR</a>
           </div>
         </article>
-        <article class="game-card" style="--accent:#FF2D2D;--accent-glow:rgba(255,45,45,0.3)" data-delay="6">
+        <article class="game-card" style="--accent:#FF2D2D;--accent-glow:rgba(255,45,45,0.3)" data-delay="18">
           <div class="game-image"><img src="night-city-cover.jpg" alt="Night City" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row"><h3 class="game-title">NIGHT CITY</h3></div>
@@ -499,7 +518,7 @@
             <a href="https://foko-games.itch.io/nigth-city" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#FF2D2D">JUGAR</a>
           </div>
         </article>
-        <article class="game-card" style="--accent:#00D4FF;--accent-glow:rgba(0,212,255,0.3)" data-delay="3">
+        <article class="game-card" style="--accent:#00D4FF;--accent-glow:rgba(0,212,255,0.3)" data-delay="19">
           <div class="game-image"><img src="invaders-cover.jpg" alt="Foko Games Invaders" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row"><h3 class="game-title">FOKO GAMES INVADERS</h3></div>
@@ -509,7 +528,7 @@
             <a href="https://foko-games.itch.io/foko-games-invaders" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#00D4FF;color:#000">JUGAR</a>
           </div>
         </article>
-        <article class="game-card" style="--accent:#22C55E;--accent-glow:rgba(34,197,94,0.3)" data-delay="4">
+        <article class="game-card" style="--accent:#22C55E;--accent-glow:rgba(34,197,94,0.3)" data-delay="20">
           <div class="game-image"><img src="pcsoccer-cover.jpg" alt="PC Soccer NES" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row"><h3 class="game-title">PC SOCCER NES</h3></div>
@@ -519,7 +538,7 @@
             <a href="https://foko-games.itch.io/pc-soccer-nes" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#22C55E">JUGAR</a>
           </div>
         </article>
-        <article class="game-card" style="--accent:#A855F7;--accent-glow:rgba(168,85,247,0.3)" data-delay="5">
+        <article class="game-card" style="--accent:#A855F7;--accent-glow:rgba(168,85,247,0.3)" data-delay="21">
           <div class="game-image"><img src="heroes-cover.jpg" alt="Heroes of Darklight" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row"><h3 class="game-title">HEROES OF DARKLIGHT</h3></div>
@@ -529,7 +548,7 @@
             <a href="https://foko-games.itch.io/heroes-of-darkligth" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#A855F7">JUGAR</a>
           </div>
         </article>
-        <article class="game-card" style="--accent:#38BDF8;--accent-glow:rgba(56,189,248,0.3)" data-delay="7">
+        <article class="game-card" style="--accent:#38BDF8;--accent-glow:rgba(56,189,248,0.3)" data-delay="22">
           <div class="game-image"><img src="elfaro-cover.png" alt="El Faro de Sant Bru" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row"><h3 class="game-title">EL FARO DE SANT BRU</h3></div>
@@ -539,7 +558,7 @@
             <a href="https://foko-games.itch.io/el-faro-de-sant-bru" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#38BDF8;color:#000">JUGAR</a>
           </div>
         </article>
-        <article class="game-card" style="--accent:#94A3B8;--accent-glow:rgba(148,163,184,0.3)" data-delay="8">
+        <article class="game-card" style="--accent:#94A3B8;--accent-glow:rgba(148,163,184,0.3)" data-delay="23">
           <div class="game-image"><img src="lighthouse-cover.png" alt="The Lighthouse of Sant Bru" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row"><h3 class="game-title">THE LIGHTHOUSE OF SANT BRU</h3></div>
