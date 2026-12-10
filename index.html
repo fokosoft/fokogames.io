@@ -73,7 +73,7 @@
     .subsection h3{font-family:'Press Start 2P',monospace;font-size:11px;letter-spacing:2px;color:var(--sub,#F5A623);line-height:1.7}
     .sub-note{font-family:'Space Mono',monospace;font-size:10px;color:#4A4A4A;letter-spacing:1px;text-transform:uppercase}
     .sub-rule{flex:1 1 40px;min-width:30px;height:1px;background:#1A1A1A}
-    .tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;max-width:880px;margin:0 auto 64px}
+    .tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-bottom:64px}
     .game-card{background:#0A0A0F;border:1px solid #1A1A1A;border-radius:4px;overflow:hidden;transition:border-color .3s,box-shadow .3s,transform .3s;opacity:0;transform:translateY(40px)}
     .game-card.visible{opacity:1;transform:translateY(0);transition:opacity .6s ease,transform .6s ease,border-color .3s,box-shadow .3s}
     .game-card:hover{border-color:var(--accent);box-shadow:0 0 20px var(--accent-glow);transform:translateY(-4px)}
@@ -223,7 +223,20 @@
         <span class="sub-rule"></span>
       </div>
       <div class="tools-grid">
-        <article class="game-card featured" style="--accent:#F2860F;--accent-glow:rgba(242,134,15,0.35)" data-delay="0">
+        <article class="game-card featured" style="--accent:#B14FE8;--accent-glow:rgba(177,79,232,0.35)" data-delay="0">
+          <div class="game-image"><img src="retrodaw-cover.jpg" alt="RETRO//DAW" loading="lazy" decoding="async"></div>
+          <div class="game-body">
+            <div class="game-title-row">
+              <h3 class="game-title">RETRO//DAW</h3>
+              <span class="game-badge" style="background:#B14FE8;color:#fff">14,99 &euro;</span>
+            </div>
+            <p class="game-genre" style="color:#B14FE8">DAW &middot; CHIPTUNE Y 8/16 BITS</p>
+            <p class="game-desc">Un estudio de m&uacute;sica con los chips emulados desde cero a partir de la documentaci&oacute;n del hardware: SN76489, el 2A03 de NES con sus expansiones, Game Boy, AY-3-8910, YM2612 y YM2151, SID 6581, SCC... Importa MIDI, VGM, NSF, SPC, SID y m&oacute;dulos, y exporta a WAV, MIDI, VGM, hUGETracker, FamiTracker, PT3 o tablas de notas listas para tu juego. Y se puede manejar con IA por MCP, desde Claude.</p>
+            <p class="game-platforms">WINDOWS Y LINUX &middot; v0.2.0 &middot; ES / EN / JA</p>
+            <a href="https://foko-games.itch.io/retro-daw" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#B14FE8;color:#fff">COMPRAR</a>
+          </div>
+        </article>
+        <article class="game-card featured" style="--accent:#F2860F;--accent-glow:rgba(242,134,15,0.35)" data-delay="1">
           <div class="game-image"><img src="fokocore-cover.jpg" alt="Foko Core" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -279,11 +292,24 @@
       </div>
       <div class="subsection">
         <h3>JUEGOS</h3>
-        <span class="sub-note">24 t&iacute;tulos publicados</span>
+        <span class="sub-note">25 t&iacute;tulos publicados</span>
         <span class="sub-rule"></span>
       </div>
       <div class="games-grid">
-        <article class="game-card featured" style="--accent:#E0B13C;--accent-glow:rgba(224,177,60,0.35)" data-delay="0">
+        <article class="game-card featured" style="--accent:#4CAF50;--accent-glow:rgba(76,175,80,0.35)" data-delay="0">
+          <div class="game-image"><img src="zink-cover.png" alt="Legend of Zink" loading="lazy" decoding="async"></div>
+          <div class="game-body">
+            <div class="game-title-row">
+              <h3 class="game-title">LEGEND OF ZINK</h3>
+              <span class="game-badge" style="background:#4CAF50;color:#000">NUEVO</span>
+            </div>
+            <p class="game-genre" style="color:#4CAF50">AVENTURA &middot; ACCI&Oacute;N NES</p>
+            <p class="game-desc">Zink hereda la espada y el escudo de su abuelo y sale a recuperar los cuatro Cristales del Alba, romper el sello del Castillo Oscuro y acabar con el Mago Oscuro. Homenaje construido sobre el pack de assets de Balloon Cart, con ROM en espa&ntilde;ol, ingl&eacute;s y japon&eacute;s.</p>
+            <p class="game-platforms">NES &middot; ROM .NES &middot; ES / EN / JA</p>
+            <a href="https://foko-games.itch.io/legend-of-zink" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#4CAF50;color:#000">DESCARGAR</a>
+          </div>
+        </article>
+        <article class="game-card featured" style="--accent:#E0B13C;--accent-glow:rgba(224,177,60,0.35)" data-delay="1">
           <div class="game-image"><img src="colossus-cover.jpg" alt="Colossus Crash" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -714,7 +740,7 @@
       </div>
       <div class="about-grid">
         <div class="stats-grid">
-          <div class="stat-item"><div class="stat-value" style="color:#FF2D2D">28+</div><div class="stat-label">JUEGOS</div></div>
+          <div class="stat-item"><div class="stat-value" style="color:#FF2D2D">30+</div><div class="stat-label">JUEGOS</div></div>
           <div class="stat-item"><div class="stat-value" style="color:#00D4FF">2015</div><div class="stat-label">DESDE</div></div>
           <div class="stat-item"><div class="stat-value" style="color:#00FF88">SOFT</div><div class="stat-label">FOKO SOFT</div></div>
           <div class="stat-item"><div class="stat-value" style="color:#A855F7">F0K0</div><div class="stat-label">M&Uacute;SICA</div></div>
