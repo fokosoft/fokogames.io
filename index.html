@@ -73,7 +73,7 @@
     .subsection h3{font-family:'Press Start 2P',monospace;font-size:11px;letter-spacing:2px;color:var(--sub,#F5A623);line-height:1.7}
     .sub-note{font-family:'Space Mono',monospace;font-size:10px;color:#4A4A4A;letter-spacing:1px;text-transform:uppercase}
     .sub-rule{flex:1 1 40px;min-width:30px;height:1px;background:#1A1A1A}
-    .tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-bottom:64px}
+    .tools-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;max-width:880px;margin:0 auto 64px}
     .game-card{background:#0A0A0F;border:1px solid #1A1A1A;border-radius:4px;overflow:hidden;transition:border-color .3s,box-shadow .3s,transform .3s;opacity:0;transform:translateY(40px)}
     .game-card.visible{opacity:1;transform:translateY(0);transition:opacity .6s ease,transform .6s ease,border-color .3s,box-shadow .3s}
     .game-card:hover{border-color:var(--accent);box-shadow:0 0 20px var(--accent-glow);transform:translateY(-4px)}
@@ -275,26 +275,40 @@
             <p class="press-badge">📰 Cobertura en prensa retro &middot; <a href="https://foko-games.itch.io/nes-game-studio/devlog" target="_blank" rel="noopener noreferrer">Ver devlog</a></p>
           </div>
         </article>
-        <article class="game-card featured" style="--accent:#F5A623;--accent-glow:rgba(245,166,35,0.35)" data-delay="3">
-          <div class="game-image"><img src="zxsmaker-cover.png" alt="ZXS-Maker" loading="lazy" decoding="async"></div>
-          <div class="game-body">
-            <div class="game-title-row">
-              <h3 class="game-title">ZXS-MAKER</h3>
-            </div>
-            <p class="game-genre" style="color:#F5A623">MOTOR &middot; EDITOR ZX SPECTRUM</p>
-            <p class="game-desc">Cre&aacute; un juego real de ZX Spectrum desde el navegador: cuatro motores (cenital, texto, isom&eacute;trico, plataformas) y exportaci&oacute;n directa a .TAP, sin ensamblador externo.</p>
-            <p class="game-platforms">BROWSER &middot; EXPORTA .TAP</p>
-            <a href="https://foko-games.itch.io/zxs-maker" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#F5A623;color:#000">PROBAR AHORA</a>
-          </div>
-        </article>
       </div>
       <div class="subsection">
         <h3>JUEGOS</h3>
-        <span class="sub-note">25 t&iacute;tulos publicados</span>
+        <span class="sub-note">27 t&iacute;tulos publicados</span>
         <span class="sub-rule"></span>
       </div>
       <div class="games-grid">
-        <article class="game-card featured" style="--accent:#4CAF50;--accent-glow:rgba(76,175,80,0.35)" data-delay="0">
+        <article class="game-card featured" style="--accent:#5B8DD9;--accent-glow:rgba(91,141,217,0.35)" data-delay="0">
+          <div class="game-image"><img class="top" src="soulwarrior-cover.png" alt="Soul of Warrior NES" loading="lazy" decoding="async"></div>
+          <div class="game-body">
+            <div class="game-title-row">
+              <h3 class="game-title">SOUL OF WARRIOR NES</h3>
+              <span class="game-badge" style="background:#5B8DD9;color:#000">2,00 &euro;</span>
+            </div>
+            <p class="game-genre" style="color:#5B8DD9">MOBA &middot; NES</p>
+            <p class="game-desc">Dos carriles, cuatro h&eacute;roes y un Troll en una jaula: el que la rompa se lo queda. Un MOBA para NES jugable en el navegador: empuj&aacute;s minions, tir&aacute;s las dos torres de un carril y destru&iacute;s la base roja. Theron lanza misiles buscadores, Airyn pasa los minions enemigos a su bando, Ice aguanta y Typhon entra y sale con electricidad. Historia, 1v1, 2v2 y duelo a pantalla partida.</p>
+            <p class="game-platforms">NAVEGADOR Y NES &middot; MMC5 &middot; ES / EN</p>
+            <a href="https://foko-games.itch.io/soul-of-warrior" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#5B8DD9;color:#000">JUGAR</a>
+          </div>
+        </article>
+        <article class="game-card featured" style="--accent:#F09A3E;--accent-glow:rgba(240,154,62,0.35)" data-delay="1">
+          <div class="game-image"><img class="top" src="rocketnes-cover.png" alt="Rocket and Sky NES" loading="lazy" decoding="async"></div>
+          <div class="game-body">
+            <div class="game-title-row">
+              <h3 class="game-title">ROCKET AND SKY (NES)</h3>
+              <span class="game-badge" style="background:#F09A3E;color:#000">3,00 &euro;</span>
+            </div>
+            <p class="game-genre" style="color:#F09A3E">ACCI&Oacute;N &middot; NES</p>
+            <p class="game-desc">Sky pilota el helic&oacute;ptero, Rocket entra por la puerta, y ninguno puede solo. La idea llevada a la NES: sobrevol&aacute;s el desierto reventando radares y anti&aacute;reos, aterriz&aacute;s y asalt&aacute;s las bases a pie en primera persona. Ocho misiones, tres helic&oacute;pteros y tres modos. No hay partidas guardadas.</p>
+            <p class="game-platforms">NES &middot; ROM .NES &middot; EMULADOR</p>
+            <a href="https://foko-games.itch.io/rocket-and-sky" target="_blank" rel="noopener noreferrer" class="game-btn" style="background:#F09A3E;color:#000">COMPRAR</a>
+          </div>
+        </article>
+        <article class="game-card featured" style="--accent:#4CAF50;--accent-glow:rgba(76,175,80,0.35)" data-delay="2">
           <div class="game-image"><img src="zink-cover.png" alt="Legend of Zink" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
@@ -473,7 +487,7 @@
           <div class="game-image"><img src="rocketsky-cover.jpg" alt="Rocket and Sky" loading="lazy" decoding="async"></div>
           <div class="game-body">
             <div class="game-title-row">
-              <h3 class="game-title">ROCKET AND SKY</h3>
+              <h3 class="game-title">ROCKET AND SKY (PC)</h3>
               <span class="game-badge" style="background:#E85D2A;color:#fff">PROTOTIPO</span>
             </div>
             <p class="game-genre" style="color:#E85D2A">ACCI&Oacute;N &middot; DOBLE PERSPECTIVA</p>
@@ -730,7 +744,7 @@
       </div>
       <div class="about-grid">
         <div class="stats-grid">
-          <div class="stat-item"><div class="stat-value" style="color:#FF2D2D">30+</div><div class="stat-label">JUEGOS</div></div>
+          <div class="stat-item"><div class="stat-value" style="color:#FF2D2D">31+</div><div class="stat-label">JUEGOS</div></div>
           <div class="stat-item"><div class="stat-value" style="color:#00D4FF">2015</div><div class="stat-label">DESDE</div></div>
           <div class="stat-item"><div class="stat-value" style="color:#00FF88">SOFT</div><div class="stat-label">FOKO SOFT</div></div>
           <div class="stat-item"><div class="stat-value" style="color:#A855F7">F0K0</div><div class="stat-label">M&Uacute;SICA</div></div>
